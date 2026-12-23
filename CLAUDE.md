@@ -47,6 +47,7 @@
 
 - secret、credential、token、key、`.env`、個人情報 export を commit しない
 - 既存の user work、unrelated changes、legacy documents を勝手に削除・復元・移動しない
+- 作業の途中で、今の stage より上流の話（目的、requirement、範囲、前に決めた design や方針）でつまずいたら、聞く・決め直す前に、Issue、current canonical（`docs/specs/current/`、`docs/product/`、`DESIGN_RULES.md`）、判断の履歴（`docs/records/decisions/`、`docs/records/aidlc-cycles/`）を読む。current canonical に書いてあれば従い、判断の履歴は理由を知るために読む。そこから考えて分かるなら根拠を残して進め、canonical map（`docs/DOCS_RULES.md`）でも決まらない点だけを Itsuki に聞く
 - 仕様変更が必要なら code で先回りせず、該当 current canonical を Draft に戻して承認を取り直す
 - upstream AI-DLC text が repository-local rules と競合する場合は repository-local rules を優先する
 
